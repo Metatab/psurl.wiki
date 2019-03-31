@@ -12,6 +12,9 @@ The goal of using a PSURL is to open the file and extract information. The steps
 * Fetch: Download a remote resource to local file. 
 * Extract: Extract a single part form a larger file, such as a single file from an archive. 
 
+
+
+
 # Subclasses
 
 * CustomUrl: A Url that has a custom, non standard scheme, such as 'socrata+http://chhs.data.ca.gov/api/views/tthg-z4mf' or 'census://2015/5/CA/140/B17001'. Custom URLS must be resolved to a traditional URLs. 
